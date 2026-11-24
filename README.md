@@ -1,4 +1,4 @@
-﻿# AgnesFree
+# AgnesFree
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -8,7 +8,7 @@
 
 AnÃ¡lise profunda da **Agnes AI** (Sapiens AI): API multimodal compatÃ­vel com OpenAI oferecendo texto (`agnes-2.0-flash`), imagem (`agnes-image-2.1-flash`) e vÃ­deo (`agnes-video-v2.0`) a **US$ 0** â€” modelos, limites do plano gratuito, planos pagos, desempenho, privacidade e veredito prÃ¡tico.
 
-**Guia completo:** https://inematds.github.io/agnesfree/guia/
+**Guia completo:** https://linnoff88-dev.github.io/
 
 **Testar / conhecer a Agnes AI (campanha oficial):** https://agnes-ai.com/campaign
 
@@ -27,7 +27,7 @@ As 6 regras que valem dinheiro (detalhes no doc):
 
 Base da API: `https://apihub.agnes-ai.com/v1` (compatÃ­vel com OpenAI), auth via `Authorization: Bearer $AGNES_API_KEY`.
 
-Parte do ecossistema [INEMA.CLUB](https://inema.club).
+Parte do ecossistema [ARCKHÉ AI](https://ARCKHÉ AI).
 
 ---
 
