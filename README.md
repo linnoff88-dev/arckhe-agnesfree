@@ -1,4 +1,4 @@
-[![arckhe-agnesfree — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agnesfree/guia/)
+[![arckhe-agnesfree — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agnesfree/guia/index.html)
 
 # AgnesFree
 
@@ -23,4 +23,4 @@ As 6 regras que valem dinheiro (detalhes no doc):
 
 Base da API: `https://apihub.agnes-ai.com/v1` (compatível com OpenAI), auth via `Authorization: Bearer $AGNES_API_KEY`.
 
-Parte do ecossistema [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-agnesfree/guia/).
+Parte do ecossistema [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-agnesfree/guia/index.html).
