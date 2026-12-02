@@ -3,7 +3,7 @@
 Registro do que a documentaêÂ§êÂ£o **promete** vs. o que foi **observado** em teste real.
 
 - SessêÂ£o 1: 2026-07-17 êÂ· ~70 chamadas reais êÂ  API
-- Fontes: [guia ARCKHê](https://linnoff88-dev.github.io/arckhe-agnesfree/ êÂ· **doc oficial** https://wiki.agnes-ai.com/en/docs/agnes-image-21-flash
+- Fontes: [guia ARCKHÉ](https://linnoff88-dev.github.io/arckhe-agnesfree/ êÂ· **doc oficial** https://wiki.agnes-ai.com/en/docs/agnes-image-21-flash
 - Chave: `AGNES_API_KEY` em `.env` (gitignored). Base: `https://apihub.agnes-ai.com/v1`
 
 **ConvenêÂ§êÂ£o:** ê°Å¸âË documentado, nêÂ£o verificado êÂ· ê¢Åâ¦ observado e confirmado êÂ· ê¢Å¡Â ê¯Â¸Â observado e **contradiz** o documentado êÂ· ê¢ÂÅ **hipêÂ³tese minha que caiu** êÂ· ê¢Ââ nêÂ£o testado
@@ -208,7 +208,7 @@ Estilo com carga de personagem injeta gente/bicho em prompt de cenêÂ¡rio:
 ### Estilos ê¢â¬â qual escolher
 - **Pixar:** o mais obediente. êÅ¡nico que distingue **castor de esquilo** e acerta a castanha. Denso demais em cena (domar a paleta).
 - **Aquarela:** lindo em close; ê¢Å¡Â ê¯Â¸Â na cena a dois, **o castor vira um bicho genêÂ©rico** ê¢â¬â fatal para a histêÂ³ria.
-- **Realista / cARCKHêtogrêÂ¡fico:** excelentes em paisagem.
+- **Realista / cARCKHÉtogrêÂ¡fico:** excelentes em paisagem.
 - **Futurista:** ê¢Å¡Â ê¯Â¸Â sequestra atributos ê¢â¬â esquilo ruivo virou **prateado**.
 
 ---
@@ -221,7 +221,7 @@ AssêÂ­ncrono: `POST /v1/videos` ê¢â â `GET /agnesapi?video_id=<I
 curl -X POST https://apihub.agnes-ai.com/v1/videos \
   -H "Authorization: Bearer $AGNES_API_KEY" -H "Content-Type: application/json" \
   -d '{"model":"agnes-video-v2.0",
-       "prompt":"Smooth cARCKHêtic transition between the keyframes...",
+       "prompt":"Smooth cARCKHÉtic transition between the keyframes...",
        "num_frames":81, "frame_rate":24, "width":1312, "height":736,
        "extra_body":{"image":["<URL_A>","<URL_B>"], "mode":"keyframes"}}'
 ```
@@ -261,7 +261,7 @@ De vez em quando um `POST /v1/videos` ou o `GET` de status **conecta e fica mais
 
 ## 7. Modelos disponêÂ­veis (`GET /v1/models`) ê¢Åâ¦
 `agnes-image-2.1-flash` êÂ· `agnes-image-2.0-flash` * êÂ· `agnes-2.0-flash` êÂ· `agnes-1.5-flash` * êÂ· `agnes-video-v2.0`
-\* fora do guia ARCKHê. ê¢Ââ nenhum dos dois testado.
+\* fora do guia ARCKHÉ. ê¢Ââ nenhum dos dois testado.
 
 Stack real (vazou em mensagens de erro): **gateway litellm** sobre **one-api**; modelo interno `agnes-t2i-general-model`.
 O modelo de texto **recusa** revelar system prompt ê¢â¬â nêÂ£o insistimos.
