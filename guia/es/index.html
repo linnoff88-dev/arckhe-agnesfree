@@ -2,23 +2,22 @@
 
 <html lang="es">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>AgnesFree ê¢â¬â AnêÂ¡lisis en profundidad de Agnes AI (texto, imagen y video a US$ 0)</title>
-<meta content="GuêÂ­a y anêÂ¡lisis profundo de Agnes AI (Sapiens AI): API multimodal compatible con OpenAI con texto, imagen y video gratuitos ê¢â¬â modelos, lêÂ­mites, planes, privacidad y veredicto prêÂ¡ctico." name="description"/>
+<title>AgnesFree — Análisis en profundidad de Agnes AI (texto, imagen y video a US$ 0)</title>
+<meta content="Guía y análisis profundo de Agnes AI (Sapiens AI): API multimodal compatible con OpenAI con texto, imagen y video gratuitos — modelos, límites, planes, privacidad y veredicto práctico." name="description"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
-    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -38,8 +37,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .ARCKHÉ:hover{filter:brightness(1.15)}
+  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .inema:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -47,7 +46,7 @@
   nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
@@ -76,7 +75,7 @@
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px 1fr;gap:16px;margin-bottom:26px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -95,162 +94,161 @@
   ul.tight{margin:.4em 0 0;padding-left:1.2em;color:var(--mut);font-size:.93rem}
   ul.tight li{margin:.25em 0}
 </style>
-<link href="https://linnoff88-dev.github.io/arckhe-agnesfree/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-agnesfree/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-agnesfree/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="../en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
+<link href="https://inematds.github.io/agnesfree/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/agnesfree/guia/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/agnesfree/guia/es/" hreflang="es" rel="alternate"/></head>
+<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <nav><div class="wrap">
-<a class="brand" href="#top"><span class="emoji">ê°Å¸â¦Â°ê¯Â¸Â</span> AgnesFree</a>
+<a class="brand" href="#top"><span class="emoji">🅰️</span> AgnesFree</a>
 <span class="sep">|</span>
 <span class="clubpro">
-<a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">ARCKHÉ AI</a>
+<a class="inema" href="https://linnoff88-dev.github.io/arckhe-agnesfree" rel="noopener" target="_blank">ARCKHÉ AI.CLUB</a>
 <span class="sep">-</span>
-<a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">PRO</a>
+<a class="pro" href="https://linnoff88-dev.github.io/arckhe-agnesfree" rel="noopener" target="_blank">PRO</a>
 </span>
 <div class="links">
-<a class="sec" href="#oque">QuêÂ© es</a>
+<a class="sec" href="#oque">Qué es</a>
 <a class="sec" href="#modelos">Modelos</a>
-<a class="sec" href="#limites">LêÂ­mites</a>
-<a class="sec" href="#guia">GuêÂ­a de uso</a>
+<a class="sec" href="#limites">Límites</a>
+<a class="sec" href="#guia">Guía de uso</a>
 <a class="sec" href="#dicas">Consejos</a>
 <a class="sec" href="#veredito">Veredicto</a>
-<button aria-label="Cambiar tema" class="tgl" id="themeToggle" title="Cambiar tema">ê°Å¸Åâ¢</button>
-<a class="btn" href="https://github.com/linnoff88-dev/arckhe-agnesfree" rel="noopener" target="_blank">GitHub</a>
+<button aria-label="Cambiar tema" class="tgl" id="themeToggle" title="Cambiar tema">🌙</button>
+<a class="btn" href="https://github.com/inematds/agnesfree" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 <header class="hero" id="top">
 <div class="glow"></div>
 <div class="wrap">
 <div>
-<span class="chip">AnêÂ¡lisis en profundidad êÂ· Agnes AI (Sapiens AI)</span>
-<h1>Texto, imagen y video por <span class="amb">US$ 0</span> ê¢â¬â êÂ¿vale la pena?</h1>
-<p class="lead">API multimodal compatible con el estêÂ¡ndar OpenAI, con los principales modelos gratuitos. Esto es lo que es real, cuêÂ¡les son los lêÂ­mites y cuêÂ¡les son los riesgos.</p>
+<span class="chip">Análisis en profundidad · Agnes AI (Sapiens AI)</span>
+<h1>Texto, imagen y video por <span class="amb">US$ 0</span> — ¿vale la pena?</h1>
+<p class="lead">API multimodal compatible con el estándar OpenAI, con los principales modelos gratuitos. Esto es lo que es real, cuáles son los límites y cuáles son los riesgos.</p>
 <div class="cta">
-<a class="btn" href="https://agnes-ai.com/campaign" rel="noopener" target="_blank">Probar Agnes AI gratis ê¢â â</a>
-<a class="btn ghost" href="#guia">Comenzar la guêÂ­a</a>
-<a class="btn ghost" href="https://wiki.agnes-ai.com/en/docs/agnes-20-flash" rel="noopener" target="_blank">DocumentaciêÂ³n oficial</a>
+<a class="btn" href="https://agnes-ai.com/campaign" rel="noopener" target="_blank">Probar Agnes AI gratis ↗</a>
+<a class="btn ghost" href="#guia">Comenzar la guía</a>
+<a class="btn ghost" href="https://wiki.agnes-ai.com/en/docs/agnes-20-flash" rel="noopener" target="_blank">Documentación oficial</a>
 </div>
 </div>
-<figure><img alt="Agnes AI ê¢â¬â texto, imagen, video y agentes 100% gratuitos" src="../assets/hero.jpg"/></figure>
+<figure><img alt="Agnes AI — texto, imagen, video y agentes 100% gratuitos" src="../assets/hero.jpg"/></figure>
 </div>
 </header>
 <section id="oque"><div class="wrap">
-<span class="chip">QuêÂ© es</span>
-<h2>Una API multimodal gratuita ê¢â¬â con letra chica</h2>
-<p class="sub">Agnes AI, de Sapiens AI (Singapur), ofrece modelos propios de texto, visiêÂ³n, imagen y video mediante una API compatible con OpenAI. êÂ«GratisêÂ» significa que no se cobra por token ni generaciêÂ³n; no implica uso irrestricto o garantizado, ni que sea adecuado para producciêÂ³n crêÂ­tica.</p>
+<span class="chip">Qué es</span>
+<h2>Una API multimodal gratuita — con letra chica</h2>
+<p class="sub">Agnes AI, de Sapiens AI (Singapur), ofrece modelos propios de texto, visión, imagen y video mediante una API compatible con OpenAI. «Gratis» significa que no se cobra por token ni generación; no implica uso irrestricto o garantizado, ni que sea adecuado para producción crítica.</p>
 <div class="grid g3">
-<div class="card"><h3>ê°Å¸âÂ¸ Costo excepcional</h3><p>Texto, imagen y video actualmente a US$ 0 ê¢â¬â incluso vêÂ­a API. Una de las ofertas gratuitas mêÂ¡s agresivas de 2026.</p></div>
-<div class="card"><h3>ê°Å¸âÅ Compatible con OpenAI</h3><p>El mismo formato de llamada de los SDK de OpenAI: intêÂ©gralo en n8n, Python, Node, agentes y apps existentes cambiando solo la URL base y la clave.</p></div>
-<div class="card"><h3>ê¢Å¡Â ê¯Â¸Â Sin SLA en el plan gratuito</h3><p>Sin garantêÂ­a de uptime, los lêÂ­mites pueden cambiar y, en el plan gratuito, tus datos pueden entrenar los modelos (salvo opt-out). No lo uses como êÂºnico proveedor en un sistema crêÂ­tico.</p></div>
+<div class="card"><h3>💸 Costo excepcional</h3><p>Texto, imagen y video actualmente a US$ 0 — incluso vía API. Una de las ofertas gratuitas más agresivas de 2026.</p></div>
+<div class="card"><h3>🔌 Compatible con OpenAI</h3><p>El mismo formato de llamada de los SDK de OpenAI: intégralo en n8n, Python, Node, agentes y apps existentes cambiando solo la URL base y la clave.</p></div>
+<div class="card"><h3>⚠️ Sin SLA en el plan gratuito</h3><p>Sin garantía de uptime, los límites pueden cambiar y, en el plan gratuito, tus datos pueden entrenar los modelos (salvo opt-out). No lo uses como único proveedor en un sistema crítico.</p></div>
 </div>
 </div></section>
 <section id="modelos"><div class="wrap">
 <span class="chip">Modelos</span>
 <h2>Los tres modelos principales</h2>
-<p class="sub">Una sola clave y un solo gateway (<code>apihub.agnes-ai.com</code>) para texto/visiêÂ³n, imêÂ¡genes y video.</p>
+<p class="sub">Una sola clave y un solo gateway (<code>apihub.agnes-ai.com</code>) para texto/visión, imágenes y video.</p>
 <div class="grid g3">
-<div class="card"><h3>ê°Å¸âÂ¬ Agnes 2.0 Flash</h3><p>Texto, visiêÂ³n y agentes. ConversaciêÂ³n, razonamiento, cêÂ³digo, llamadas a herramientas, streaming y visiêÂ³n mediante URL de imagen. Contexto declarado de <strong>512K tokens</strong> (los catêÂ¡logos externos mencionan 256K; haz una prueba antes de enviar contextos enormes). US$ 0 por millêÂ³n de tokens.</p>
+<div class="card"><h3>💬 Agnes 2.0 Flash</h3><p>Texto, visión y agentes. Conversación, razonamiento, código, llamadas a herramientas, streaming y visión mediante URL de imagen. Contexto declarado de <strong>512K tokens</strong> (los catálogos externos mencionan 256K; haz una prueba antes de enviar contextos enormes). US$ 0 por millón de tokens.</p>
 <pre><span class="k">POST</span> <span class="s">https://apihub.agnes-ai.com/v1/chat/completions</span>
 model: <span class="s">agnes-2.0-flash</span></pre></div>
-<div class="card"><h3>ê°Å¸âÂ¼ê¯Â¸Â Agnes Image 2.1 Flash</h3><p>Textoê¢â âimagen, imagenê¢â âimagen, rediseêÂ±o, ediciêÂ³n mediante instrucciones, respuesta en URL o Base64, resoluciones de 1K a 4K en las proporciones 1:1, 16:9, 9:16, 4:3, 3:4, 2:3, 3:2 y 21:9. US$ 0 por imagen.</p>
+<div class="card"><h3>🖼️ Agnes Image 2.1 Flash</h3><p>Texto→imagen, imagen→imagen, rediseño, edición mediante instrucciones, respuesta en URL o Base64, resoluciones de 1K a 4K en las proporciones 1:1, 16:9, 9:16, 4:3, 3:4, 2:3, 3:2 y 21:9. US$ 0 por imagen.</p>
 <pre><span class="k">POST</span> <span class="s">https://apihub.agnes-ai.com/v1/images/generations</span>
 model: <span class="s">agnes-image-2.1-flash</span></pre></div>
-<div class="card"><h3>ê°Å¸Å½Â¬ Agnes Video V2.0</h3><p>Textoê¢â âvideo, imagenê¢â âvideo, keyframes, control de cêÂ¡mara/movimiento mediante prompt, 480p/720p/1080p, generaciêÂ³n asêÂ­ncrona. Hasta 441 frames por solicitud (fêÂ³rmula <code>8n+1</code>). US$ 0 por segundo.</p>
+<div class="card"><h3>🎬 Agnes Video V2.0</h3><p>Texto→video, imagen→video, keyframes, control de cámara/movimiento mediante prompt, 480p/720p/1080p, generación asíncrona. Hasta 441 frames por solicitud (fórmula <code>8n+1</code>). US$ 0 por segundo.</p>
 <pre><span class="k">POST</span> <span class="s">https://apihub.agnes-ai.com/v1/videos</span>
 <span class="k">GET</span>  <span class="s">.../agnesapi?video_id=ID</span></pre></div>
 </div>
 <div class="tw">
 <table>
-<tr><th>ProporciêÂ³n</th><th class="r">1K</th><th class="r">2K</th><th class="r">3K</th><th class="r">4K</th></tr>
-<tr><td>1:1</td><td class="r">1024êâ1024</td><td class="r">2048êâ2048</td><td class="r">3072êâ3072</td><td class="r">4096êâ4096</td></tr>
-<tr><td>16:9</td><td class="r">1312êâ736</td><td class="r">2624êâ1472</td><td class="r">3936êâ2208</td><td class="r">5248êâ2944</td></tr>
-<tr><td>9:16</td><td class="r">736êâ1312</td><td class="r">1472êâ2624</td><td class="r">2208êâ3936</td><td class="r">2944êâ5248</td></tr>
-<tr><td>4:3</td><td class="r">1152êâ864</td><td class="r">2304êâ1728</td><td class="r">3456êâ2592</td><td class="r">4608êâ3456</td></tr>
-<tr><td>3:4</td><td class="r">864êâ1152</td><td class="r">1728êâ2304</td><td class="r">2592êâ3456</td><td class="r">3456êâ4608</td></tr>
+<tr><th>Proporción</th><th class="r">1K</th><th class="r">2K</th><th class="r">3K</th><th class="r">4K</th></tr>
+<tr><td>1:1</td><td class="r">1024×1024</td><td class="r">2048×2048</td><td class="r">3072×3072</td><td class="r">4096×4096</td></tr>
+<tr><td>16:9</td><td class="r">1312×736</td><td class="r">2624×1472</td><td class="r">3936×2208</td><td class="r">5248×2944</td></tr>
+<tr><td>9:16</td><td class="r">736×1312</td><td class="r">1472×2624</td><td class="r">2208×3936</td><td class="r">2944×5248</td></tr>
+<tr><td>4:3</td><td class="r">1152×864</td><td class="r">2304×1728</td><td class="r">3456×2592</td><td class="r">4608×3456</td></tr>
+<tr><td>3:4</td><td class="r">864×1152</td><td class="r">1728×2304</td><td class="r">2592×3456</td><td class="r">3456×4608</td></tr>
 </table>
 </div>
-<p class="sub" style="margin-top:1em">Las dimensiones fuera de la tabla (p. ej., 1920êâ1080) pueden convertirse automêÂ¡ticamente. Para una miniatura de YouTube: pide <code>"size":"2K","ratio":"16:9"</code> y redimensiona a 1920êâ1080.</p>
+<p class="sub" style="margin-top:1em">Las dimensiones fuera de la tabla (p. ej., 1920×1080) pueden convertirse automáticamente. Para una miniatura de YouTube: pide <code>"size":"2K","ratio":"16:9"</code> y redimensiona a 1920×1080.</p>
 </div></section>
 <section id="fluxo"><div class="wrap">
-<span class="chip">CêÂ³mo funciona</span>
-<h2>IntegraciêÂ³n en minutos, arquitectura en capas</h2>
-<p class="sub">Como la API es compatible con OpenAI, el camino es el de siempre ê¢â¬â y la arquitectura mêÂ¡s segura usa Agnes como capa gratuita de alto volumen, nunca como êÂºnico cerebro.</p>
+<span class="chip">Cómo funciona</span>
+<h2>Integración en minutos, arquitectura en capas</h2>
+<p class="sub">Como la API es compatible con OpenAI, el camino es el de siempre — y la arquitectura más segura usa Agnes como capa gratuita de alto volumen, nunca como único cerebro.</p>
 <div class="flow">
-<span>Crear una cuenta + clave</span><span class="arr">ê¢â â</span>
-<span>Configurar el SDK para apihub.agnes-ai.com</span><span class="arr">ê¢â â</span>
-<span>Llamar a texto / imagen / video</span><span class="arr">ê¢â â</span>
+<span>Crear una cuenta + clave</span><span class="arr">→</span>
+<span>Configurar el SDK para apihub.agnes-ai.com</span><span class="arr">→</span>
+<span>Llamar a texto / imagen / video</span><span class="arr">→</span>
 <span>Alternativa con otro proveedor</span>
 </div>
 <div class="grid g3" style="margin-top:26px">
-<div class="card"><h3>ê°Å¸â¦Â°ê¯Â¸Â Capa Agnes</h3><p>Tareas gratuitas y de alto volumen: miniaturas por lotes, resêÂºmenes, clasificaciêÂ³n, agentes de prueba, videos experimentales.</p></div>
-<div class="card"><h3>ê°Å¸âÂ Segunda opciêÂ³n</h3><p>Gemini / GLM / DeepSeek como ruta alternativa cuando Agnes no estêÂ© disponible o tenga limitaciones.</p></div>
-<div class="card"><h3>ê°Å¸Â§Â  Tareas crêÂ­ticas</h3><p>OpenAI / Claude para lo que exige calidad predecible, SLA y validaciêÂ³n amplia.</p></div>
+<div class="card"><h3>🅰️ Capa Agnes</h3><p>Tareas gratuitas y de alto volumen: miniaturas por lotes, resúmenes, clasificación, agentes de prueba, videos experimentales.</p></div>
+<div class="card"><h3>🔁 Segunda opción</h3><p>Gemini / GLM / DeepSeek como ruta alternativa cuando Agnes no esté disponible o tenga limitaciones.</p></div>
+<div class="card"><h3>🧠 Tareas críticas</h3><p>OpenAI / Claude para lo que exige calidad predecible, SLA y validación amplia.</p></div>
 </div>
 </div></section>
 <section id="limites"><div class="wrap">
-<span class="chip">LêÂ­mites y planes</span>
-<h2>Lo que ofrece el plan gratuito ê¢â¬â y lo que compras con el plan pago</h2>
-<p class="sub">El plan gratuito se anuncia como gratis por tiempo indefinido, pero sin garantêÂ­a contractual: la disponibilidad, las cuotas y las polêÂ­ticas pueden cambiar. Los planes pagos compran principalmente velocidad y prioridad, no êÂ«uso ilimitadoêÂ».</p>
+<span class="chip">Límites y planes</span>
+<h2>Lo que ofrece el plan gratuito — y lo que compras con el plan pago</h2>
+<p class="sub">El plan gratuito se anuncia como gratis por tiempo indefinido, pero sin garantía contractual: la disponibilidad, las cuotas y las políticas pueden cambiar. Los planes pagos compran principalmente velocidad y prioridad, no «uso ilimitado».</p>
 <div class="grid g2">
-<div class="card"><h3>ê°Å¸â â Plan gratuito</h3>
+<div class="card"><h3>🆓 Plan gratuito</h3>
 <div class="tw"><table>
-<tr><th>Recurso</th><th class="r">LêÂ­mite efectivo</th></tr>
+<tr><th>Recurso</th><th class="r">Límite efectivo</th></tr>
 <tr><td>Texto</td><td class="r">20 req/min</td></tr>
-<tr><td>ImêÂ¡genes 1K</td><td class="r">20 img/min</td></tr>
-<tr><td>ImêÂ¡genes 2K</td><td class="r">10 img/min</td></tr>
-<tr><td>ImêÂ¡genes 3K / 4K</td><td class="r">1 img/min</td></tr>
+<tr><td>Imágenes 1K</td><td class="r">20 img/min</td></tr>
+<tr><td>Imágenes 2K</td><td class="r">10 img/min</td></tr>
+<tr><td>Imágenes 3K / 4K</td><td class="r">1 img/min</td></tr>
 <tr><td>Video</td><td class="r">1 req/min</td></tr>
 </table></div>
-<p style="margin-top:.8em">TeêÂ³ricamente 28.800 llamadas de texto/dêÂ­a y 1.200 imêÂ¡genes 1K/hora ê¢â¬â pero las colas, el fair use y la capacidad reducen el volumen real. Sin SLA.</p></div>
-<div class="card"><h3>ê°Å¸âÂ³ Token Plans (de pago)</h3>
+<p style="margin-top:.8em">Teóricamente 28.800 llamadas de texto/día y 1.200 imágenes 1K/hora — pero las colas, el fair use y la capacidad reducen el volumen real. Sin SLA.</p></div>
+<div class="card"><h3>💳 Token Plans (de pago)</h3>
 <div class="tw"><table>
 <tr><th>Plan</th><th class="r">Precio/mes*</th><th class="r">Texto / 5h</th><th class="r">Texto / semana</th></tr>
 <tr><td>Starter</td><td class="r">US$ 4</td><td class="r">1.500</td><td class="r">15.000</td></tr>
 <tr><td>Plus</td><td class="r">US$ 10</td><td class="r">7.500</td><td class="r">75.000</td></tr>
 <tr><td>Pro</td><td class="r">US$ 50</td><td class="r">30.000</td><td class="r">300.000</td></tr>
 </table></div>
-<p style="margin-top:.8em">Todos los Token Plans: hasta 1.000 RPM en texto, 4.000 imêÂ¡genes/dêÂ­a, 500 s de video/dêÂ­a, 100 RPM (1K) / 80 RPM (2K) en imagen, 5 RPM en video. *Precios vistos en una fuente de la comunidad ê¢â¬â confêÂ­rmalos en el checkout. Detalle extraêÂ±o: el plan de pago aumenta la velocidad, pero introduce cuotas temporales explêÂ­citas que el free no publica.</p></div>
+<p style="margin-top:.8em">Todos los Token Plans: hasta 1.000 RPM en texto, 4.000 imágenes/día, 500 s de video/día, 100 RPM (1K) / 80 RPM (2K) en imagen, 5 RPM en video. *Precios vistos en una fuente de la comunidad — confírmalos en el checkout. Detalle extraño: el plan de pago aumenta la velocidad, pero introduce cuotas temporales explícitas que el free no publica.</p></div>
 </div>
-<p class="sub" style="margin-top:1.4em">Puedes <strong>combinar</strong>: la clave gratuita y la clave Token Plan usan pools separados; cuando se agota el plan de pago, la clave gratuita sigue funcionando con los lêÂ­mites gratuitos. Crear varias claves de la misma categorêÂ­a <em>no</em> multiplica los lêÂ­mites (comparten el mismo pool).</p>
+<p class="sub" style="margin-top:1.4em">Puedes <strong>combinar</strong>: la clave gratuita y la clave Token Plan usan pools separados; cuando se agota el plan de pago, la clave gratuita sigue funcionando con los límites gratuitos. Crear varias claves de la misma categoría <em>no</em> multiplica los límites (comparten el mismo pool).</p>
 </div></section>
 <section id="guia"><div class="wrap">
-<span class="chip">GuêÂ­a de uso êÂ· paso a paso</span>
-<h2>De la clave a la primera generaciêÂ³n</h2>
+<span class="chip">Guía de uso · paso a paso</span>
+<h2>De la clave a la primera generación</h2>
 <p class="sub">Todo mediante el endpoint compatible con OpenAI. Cambia <code>$AGNES_API_KEY</code> por tu clave.</p>
 <div class="step"><div class="b">1</div><div>
 <h3>Crea la cuenta y la clave de API</h3>
-<p>RegêÂ­strate en la campaêÂ±a oficial ê¢â¬â <a href="https://agnes-ai.com/campaign" rel="noopener" target="_blank"><strong>agnes-ai.com/campaign</strong></a> ê¢â¬â y genera una clave gratuita. GuêÂ¡rdala como variable de entorno ê¢â¬â nunca en el cêÂ³digo.</p>
+<p>Regístrate en la campaña oficial — <a href="https://agnes-ai.com/campaign" rel="noopener" target="_blank"><strong>agnes-ai.com/campaign</strong></a> — y genera una clave gratuita. Guárdala como variable de entorno — nunca en el código.</p>
 <pre><span class="c"># acceso: https://agnes-ai.com/campaign</span>
 <span class="k">export</span> AGNES_API_KEY=<span class="s">"sua-chave-aqui"</span></pre>
 </div></div>
 <div class="step"><div class="b">2</div><div>
-<h3>Texto y agentes ê¢â¬â Agnes 2.0 Flash</h3>
+<h3>Texto y agentes — Agnes 2.0 Flash</h3>
 <p>Completaciones de chat en formato OpenAI, con streaming y llamadas a herramientas.</p>
 <pre><span class="k">curl</span> <span class="s">https://apihub.agnes-ai.com/v1/chat/completions</span> \
   -H <span class="s">"Authorization: Bearer $AGNES_API_KEY"</span> \
   -H <span class="s">"Content-Type: application/json"</span> \
-  -d <span class="s">'{"model":"agnes-2.0-flash","messages":[{"role":"user","content":"Resuma o que êÂ© a Agnes AI em 3 frases."}]}'</span></pre>
+  -d <span class="s">'{"model":"agnes-2.0-flash","messages":[{"role":"user","content":"Resuma o que é a Agnes AI em 3 frases."}]}'</span></pre>
 </div></div>
 <div class="step"><div class="b">3</div><div>
 <h3>O usa el SDK OpenAI apuntando al gateway</h3>
-<p>En Python (o Node), basta con cambiar <code>base_url</code> ê¢â¬â el resto del cêÂ³digo no cambia.</p>
+<p>En Python (o Node), basta con cambiar <code>base_url</code> — el resto del código no cambia.</p>
 <pre><span class="c"># pip install openai</span>
 <span class="k">from</span> openai <span class="k">import</span> OpenAI
 client = OpenAI(base_url=<span class="s">"https://apihub.agnes-ai.com/v1"</span>, api_key=<span class="s">"$AGNES_API_KEY"</span>)
 r = client.chat.completions.create(model=<span class="s">"agnes-2.0-flash"</span>,
-    messages=[{<span class="s">"role"</span>:<span class="s">"user"</span>,<span class="s">"content"</span>:<span class="s">"OlêÂ¡!"</span>}])
+    messages=[{<span class="s">"role"</span>:<span class="s">"user"</span>,<span class="s">"content"</span>:<span class="s">"Olá!"</span>}])
 <span class="k">print</span>(r.choices[0].message.content)</pre>
 </div></div>
 <div class="step"><div class="b">4</div><div>
-<h3>ImêÂ¡genes ê¢â¬â Agnes Image 2.1 Flash</h3>
-<p>Ej.: miniatura 16:9 en 2K (despuêÂ©s redimensiêÂ³nala a 1920êâ1080).</p>
+<h3>Imágenes — Agnes Image 2.1 Flash</h3>
+<p>Ej.: miniatura 16:9 en 2K (después redimensiónala a 1920×1080).</p>
 <pre><span class="k">curl</span> <span class="s">https://apihub.agnes-ai.com/v1/images/generations</span> \
   -H <span class="s">"Authorization: Bearer $AGNES_API_KEY"</span> \
   -H <span class="s">"Content-Type: application/json"</span> \
   -d <span class="s">'{"model":"agnes-image-2.1-flash","prompt":"thumbnail de YouTube sobre IA gratuita, estilo tech dark","size":"2K","ratio":"16:9"}'</span></pre>
 </div></div>
 <div class="step"><div class="b">5</div><div>
-<h3>Video ê¢â¬â Agnes Video V2.0 (asêÂ­ncrono)</h3>
-<p>Crea el job, recibe un <code>video_id</code> y consulta hasta que estêÂ© listo. Los frames siguen la fêÂ³rmula <code>8n+1</code> (mêÂ¡x. 441).</p>
+<h3>Video — Agnes Video V2.0 (asíncrono)</h3>
+<p>Crea el job, recibe un <code>video_id</code> y consulta hasta que esté listo. Los frames siguen la fórmula <code>8n+1</code> (máx. 441).</p>
 <pre><span class="c"># crear</span>
 <span class="k">curl</span> <span class="s">https://apihub.agnes-ai.com/v1/videos</span> \
   -H <span class="s">"Authorization: Bearer $AGNES_API_KEY"</span> \
@@ -262,27 +260,27 @@ r = client.chat.completions.create(model=<span class="s">"agnes-2.0-flash"</span
   -H <span class="s">"Authorization: Bearer $AGNES_API_KEY"</span></pre>
 </div></div>
 <div class="step"><div class="b">6</div><div>
-<h3>Desactiva el entrenamiento (êÂ¡importante!)</h3>
-<p>En el plan gratuito, los prompts y archivos pueden usarse para entrenar los modelos, salvo que desactives esta opciêÂ³n ê¢â¬â disponible dentro del servicio o a travêÂ©s del soporte. Nunca envêÂ­es datos sensibles (CPF, pacientes, contratos, claves, datos LGPD) con el plan gratuito.</p>
+<h3>Desactiva el entrenamiento (¡importante!)</h3>
+<p>En el plan gratuito, los prompts y archivos pueden usarse para entrenar los modelos, salvo que desactives esta opción — disponible dentro del servicio o a través del soporte. Nunca envíes datos sensibles (CPF, pacientes, contratos, claves, datos LGPD) con el plan gratuito.</p>
 <pre><span class="c"># canal de soporte para excluir el uso en entrenamiento</span>
 support@agnes-ai.com</pre>
 </div></div>
 </div></section>
 <section id="dicas"><div class="wrap">
-<span class="chip">Consejos êÂ· medido en una prueba real</span>
+<span class="chip">Consejos · medido en una prueba real</span>
 <h2>Las 6 reglas que valen dinero</h2>
-<p class="sub">No es teorêÂ­a: surgiêÂ³ de ~70 llamadas reales a la API, comparando lo que la documentaciêÂ³n <strong>promete</strong> con lo que habêÂ­a <strong>observado</strong>. El registro completo ê¢â¬âparêÂ¡metros aceptados, los que provocan un error HTTP 400, cuota, costo y puntos pendientesê¢â¬â estêÂ¡ en <a href="https://github.com/linnoff88-dev/arckhe-agnesfree/blob/master/NOTAS-API.md" rel="noopener" target="_blank"><code>NOTAS-API.md</code></a>.</p>
+<p class="sub">No es teoría: surgió de ~70 llamadas reales a la API, comparando lo que la documentación <strong>promete</strong> con lo que había <strong>observado</strong>. El registro completo —parámetros aceptados, los que provocan un error HTTP 400, cuota, costo y puntos pendientes— está en <a href="https://github.com/inematds/agnesfree/blob/master/NOTAS-API.md" rel="noopener" target="_blank"><code>NOTAS-API.md</code></a>.</p>
 <div class="grid g3">
-<div class="card"><h3>ê°Å¸â¡Â¬ê°Å¸â¡Â§ Prompts en inglêÂ©s</h3><p>No es una cuestiêÂ³n de calidad (estêÂ¡n empatados), sino del <strong>filtro de contenido</strong>: en portuguêÂ©s, bloquea generaciones legêÂ­timas con un error HTTP 400. Escribe el prompt en inglêÂ©s, incluso para contenido en PT.</p></div>
-<div class="card"><h3>ê°Å¸Â¦Å  Pieza <em>una</em> cola</h3><p>Cualquier animal con cola en pose frontal sale con <strong>dos</strong>. La soluciêÂ³n es especificarlo en el prompt: <code>ONE SINGLE bushy tail</code>. Se aplica a la configuraciêÂ³n general: lo que no especifiques, el modelo lo duplica.</p></div>
-<div class="card"><h3>ê°Å¸âÂ Los reintentos con backoff son obligatorios</h3><p>Cerca de <strong>el 34% de las llamadas falla con 503</strong> ê¢â¬â y el reintento recupera prêÂ¡cticamente el 100%. Sin reintentos, concluyes, equivocadamente, que la API êÂ«no funcionaêÂ».</p></div>
-<div class="card"><h3>ê°Å¸Å½Â¨ Estilo solo con estêÂ©tica</h3><p>Descriptores como <code>fur</code>, <code>expressive eyes</code> o <code>children's book</code> <strong>inyectan personajes</strong> en un prompt que era solo de escenario. En el descriptor de estilo, usa solo têÂ©rminos estêÂ©ticos.</p></div>
-<div class="card"><h3>ê°Å¸âÂ 1K para volumen</h3><p>1K tarda ~32s; <strong>4K tarda ~153s y falla mucho mêÂ¡s</strong>. La resoluciêÂ³n no cuesta nada adicional (todo cuesta US$ 0), pero sêÂ­ tiempo y una tasa de error; genera en 1K cuando el volumen importa.</p></div>
-<div class="card"><h3>ê¢Â¬â¡ê¯Â¸Â Descarga el PNG de inmediato</h3><p>La URL de retorno es <strong>temporal</strong>. Guarda el archivo en el mismo paso de la generaciêÂ³n; no conserves el enlace pensando que podrêÂ¡s recuperarlo despuêÂ©s.</p></div>
+<div class="card"><h3>🇬🇧 Prompts en inglés</h3><p>No es una cuestión de calidad (están empatados), sino del <strong>filtro de contenido</strong>: en portugués, bloquea generaciones legítimas con un error HTTP 400. Escribe el prompt en inglés, incluso para contenido en PT.</p></div>
+<div class="card"><h3>🦊 Pieza <em>una</em> cola</h3><p>Cualquier animal con cola en pose frontal sale con <strong>dos</strong>. La solución es especificarlo en el prompt: <code>ONE SINGLE bushy tail</code>. Se aplica a la configuración general: lo que no especifiques, el modelo lo duplica.</p></div>
+<div class="card"><h3>🔁 Los reintentos con backoff son obligatorios</h3><p>Cerca de <strong>el 34% de las llamadas falla con 503</strong> — y el reintento recupera prácticamente el 100%. Sin reintentos, concluyes, equivocadamente, que la API «no funciona».</p></div>
+<div class="card"><h3>🎨 Estilo solo con estética</h3><p>Descriptores como <code>fur</code>, <code>expressive eyes</code> o <code>children's book</code> <strong>inyectan personajes</strong> en un prompt que era solo de escenario. En el descriptor de estilo, usa solo términos estéticos.</p></div>
+<div class="card"><h3>📐 1K para volumen</h3><p>1K tarda ~32s; <strong>4K tarda ~153s y falla mucho más</strong>. La resolución no cuesta nada adicional (todo cuesta US$ 0), pero sí tiempo y una tasa de error; genera en 1K cuando el volumen importa.</p></div>
+<div class="card"><h3>⬇️ Descarga el PNG de inmediato</h3><p>La URL de retorno es <strong>temporal</strong>. Guarda el archivo en el mismo paso de la generación; no conserves el enlace pensando que podrás recuperarlo después.</p></div>
 </div>
-<div class="step"><div class="b">ê¢Å¡Â ê¯Â¸Â</div><div>
-<h3>Dos trampas que devuelven HTTP 200 engaêÂ±osamente</h3>
-<p><code>response_format</code> en el nivel raêÂ­z del JSON devuelve <strong>HTTP 400</strong> ê¢â¬â solo funciona dentro de <code>extra_body</code>. Peor aêÂºn: <strong>los parêÂ¡metros desconocidos se descartan en silencio</strong> (el gateway usa <code>drop_params</code>), asêÂ­ que un <code>200 OK</code> <em>no</em> demuestra que tu parêÂ¡metro se usêÂ³. Y no existe <code>seed</code> ni fine-tuning/LoRA.</p>
+<div class="step"><div class="b">⚠️</div><div>
+<h3>Dos trampas que devuelven HTTP 200 engañosamente</h3>
+<p><code>response_format</code> en el nivel raíz del JSON devuelve <strong>HTTP 400</strong> — solo funciona dentro de <code>extra_body</code>. Peor aún: <strong>los parámetros desconocidos se descartan en silencio</strong> (el gateway usa <code>drop_params</code>), así que un <code>200 OK</code> <em>no</em> demuestra que tu parámetro se usó. Y no existe <code>seed</code> ni fine-tuning/LoRA.</p>
 <pre><span class="k">curl</span> <span class="s">https://apihub.agnes-ai.com/v1/images/generations</span> \
   -H <span class="s">"Authorization: Bearer $AGNES_API_KEY"</span> -H <span class="s">"Content-Type: application/json"</span> \
   -d <span class="s">'{"model":"agnes-image-2.1-flash","prompt":"...","size":"1K","ratio":"16:9",
@@ -291,67 +289,67 @@ support@agnes-ai.com</pre>
 </div></section>
 <section id="desempenho"><div class="wrap">
 <span class="chip">Rendimiento</span>
-<h2>Lo que dicen los nêÂºmeros (y lo que no dicen)</h2>
-<p class="sub">La evidencia es buena en agentes y razonable en imagen; en video, el modelo estêÂ¡ lejos de los lêÂ­deres. Faltan benchmarks amplios e independientes de texto (SWE-bench, GPQA, MMLU-Pro, etc.).</p>
+<h2>Lo que dicen los números (y lo que no dicen)</h2>
+<p class="sub">La evidencia es buena en agentes y razonable en imagen; en video, el modelo está lejos de los líderes. Faltan benchmarks amplios e independientes de texto (SWE-bench, GPQA, MMLU-Pro, etc.).</p>
 <div class="grid g3">
-<div class="card"><h3>ê°Å¸Â¤â Texto/agentes</h3><p><strong>Claw-Eval: PassêÂ³ 60,9% ê¢â¬â 9.êÂº lugar</strong> (lêÂ­der del snapshot: Claude Opus 4.6 con 70,4%). Benchmark legêÂ­timo de 300 tareas reales verificadas por personas. Es competitivo, pero no lidera, y un solo benchmark no demuestra superioridad general en cêÂ³digo, portuguêÂ©s, matemêÂ¡ticas o precisiêÂ³n factual.</p></div>
-<div class="card"><h3>ê°Å¸âÂ¼ê¯Â¸Â Imagen</h3><p>~1.178ê¢â¬â1.184 Elo en evaluaciones de ediciêÂ³n: funcional y competitivo. Ideal para alternativas de miniaturas, banners, fondos y pruebas A/B; para piezas premium (manos, tipografêÂ­a, logotipo exacto), revisa o termina el trabajo con un modelo mêÂ¡s potente.</p></div>
-<div class="card"><h3>ê°Å¸Å½Â¬ Video</h3><p>Posiciones ~61 (T2V) y ~63 (I2V) en los rankings ê¢â¬â por debajo de los lêÂ­deres en realismo y movimiento complejo. Antes del free, costaba ~US$ 0,30/min en gateways. A US$ 0, vale la pena probarlo intensamente para escenas de apoyo y volumen.</p></div>
+<div class="card"><h3>🤖 Texto/agentes</h3><p><strong>Claw-Eval: Pass³ 60,9% — 9.º lugar</strong> (líder del snapshot: Claude Opus 4.6 con 70,4%). Benchmark legítimo de 300 tareas reales verificadas por personas. Es competitivo, pero no lidera, y un solo benchmark no demuestra superioridad general en código, portugués, matemáticas o precisión factual.</p></div>
+<div class="card"><h3>🖼️ Imagen</h3><p>~1.178–1.184 Elo en evaluaciones de edición: funcional y competitivo. Ideal para alternativas de miniaturas, banners, fondos y pruebas A/B; para piezas premium (manos, tipografía, logotipo exacto), revisa o termina el trabajo con un modelo más potente.</p></div>
+<div class="card"><h3>🎬 Video</h3><p>Posiciones ~61 (T2V) y ~63 (I2V) en los rankings — por debajo de los líderes en realismo y movimiento complejo. Antes del free, costaba ~US$ 0,30/min en gateways. A US$ 0, vale la pena probarlo intensamente para escenas de apoyo y volumen.</p></div>
 </div>
 </div></section>
 <section id="veredito"><div class="wrap">
 <span class="chip">Veredicto</span>
-<h2>êÂ¿Vale la pena? SêÂ­ ê¢â¬â con alternativa</h2>
-<p class="sub">La oferta es demasiado buena como para ignorarla en pruebas, contenido, agentes y automatizaciones no crêÂ­ticas. Pero no la uses como êÂºnico proveedor de un sistema comercial crêÂ­tico.</p>
+<h2>¿Vale la pena? Sí — con alternativa</h2>
+<p class="sub">La oferta es demasiado buena como para ignorarla en pruebas, contenido, agentes y automatizaciones no críticas. Pero no la uses como único proveedor de un sistema comercial crítico.</p>
 <div class="grid g2">
-<div class="card"><h3 class="ok">ê¢Åâ¦ DêÂ³nde usarlo</h3>
+<div class="card"><h3 class="ok">✅ Dónde usarlo</h3>
 <ul class="tight">
-<li>Miniaturas por lotes, imêÂ¡genes para cursos y blogs;</li>
+<li>Miniaturas por lotes, imágenes para cursos y blogs;</li>
 <li>Prototipos, pruebas de agentes, automatizaciones n8n;</li>
-<li>ResêÂºmenes, clasificaciêÂ³n, alternativa gratuita para otras API;</li>
+<li>Resúmenes, clasificación, alternativa gratuita para otras API;</li>
 <li>Videos experimentales y escenas de apoyo;</li>
-<li>Aplicaciones gratuitas de ARCKHÉ AI y tareas internas sin datos confidenciales.</li>
+<li>Aplicaciones gratuitas de ARCKHÉ AI.club y tareas internas sin datos confidenciales.</li>
 </ul></div>
-<div class="card"><h3 class="warn">ê°Å¸Å¡Â« DêÂ³nde evitar depender solo de ella</h3>
+<div class="card"><h3 class="warn">🚫 Dónde evitar depender solo de ella</h3>
 <ul class="tight">
-<li>AtenciêÂ³n mêÂ©dica/odontolêÂ³gica, financiera o jurêÂ­dica;</li>
+<li>Atención médica/odontológica, financiera o jurídica;</li>
 <li>Datos personales protegidos (LGPD) en el plan gratuito;</li>
 <li>Aplicaciones con SLA y agentes que no pueden dejar de funcionar;</li>
-<li>GeneraciêÂ³n en la que la calidad final debe ser predecible;</li>
+<li>Generación en la que la calidad final debe ser predecible;</li>
 <li>Sistemas comerciales sin alternativa.</li>
 </ul></div>
 </div>
 <div style="margin-top:22px">
-<pre>AplicaêÂ§êÂ£o
-   ê¢â â
+<pre>Aplicação
+   ↓
 Roteador de modelos
-   ê¢âÅê¢ââ¬ê¢ââ¬ Agnes AI: tarefas gratuitas e alto volume
-   ê¢âÅê¢ââ¬ê¢ââ¬ Gemini/GLM/DeepSeek: segunda opêÂ§êÂ£o
-   ê¢ââê¢ââ¬ê¢ââ¬ OpenAI/Claude: tarefas crêÂ­ticas ou complexas</pre>
+   ├── Agnes AI: tarefas gratuitas e alto volume
+   ├── Gemini/GLM/DeepSeek: segunda opção
+   └── OpenAI/Claude: tarefas críticas ou complexas</pre>
 </div>
 <div style="margin-top:26px">
-<div class="phase"><div class="tag">FUERTE</div><div class="d"><strong>Costo, compatibilidad y multimodalidad</strong><span>US$ 0 en tres modalidades, estêÂ¡ndar OpenAI, contexto 512K, 20 RPM gratis en texto e imagen 1K, imagen hasta 4K, buen resultado con agentes (Claw-Eval).</span></div></div>
-<div class="phase"><div class="tag">Dêâ°BIL</div><div class="d"><strong>ValidaciêÂ³n, SLA y continuidad</strong><span>Pocos benchmarks independientes, video por debajo de los lêÂ­deres, free sin SLA, los datos del free entrenan modelos (salvo opt-out), precio promocional sin garantêÂ­a, empresa nueva, documentaciêÂ³n con inconsistencias (256K vs 512K; 30 vs 20 RPM).</span></div></div>
-<div class="phase"><div class="tag">REGLA</div><div class="d"><strong>Capa gratuita de alta capacidad ê¢â¬â nunca como êÂºnico cerebro</strong><span>Usa Agnes para volumen y experimentos, con un router de modelos y alternativa con Gemini/GLM/DeepSeek y OpenAI/Claude para las tareas crêÂ­ticas.</span></div></div>
+<div class="phase"><div class="tag">FUERTE</div><div class="d"><strong>Costo, compatibilidad y multimodalidad</strong><span>US$ 0 en tres modalidades, estándar OpenAI, contexto 512K, 20 RPM gratis en texto e imagen 1K, imagen hasta 4K, buen resultado con agentes (Claw-Eval).</span></div></div>
+<div class="phase"><div class="tag">DÉBIL</div><div class="d"><strong>Validación, SLA y continuidad</strong><span>Pocos benchmarks independientes, video por debajo de los líderes, free sin SLA, los datos del free entrenan modelos (salvo opt-out), precio promocional sin garantía, empresa nueva, documentación con inconsistencias (256K vs 512K; 30 vs 20 RPM).</span></div></div>
+<div class="phase"><div class="tag">REGLA</div><div class="d"><strong>Capa gratuita de alta capacidad — nunca como único cerebro</strong><span>Usa Agnes para volumen y experimentos, con un router de modelos y alternativa con Gemini/GLM/DeepSeek y OpenAI/Claude para las tareas críticas.</span></div></div>
 </div>
 </div></section>
 <footer>
 <div class="wrap">
 <div class="pill">agnes-2.0-flash</div><div class="pill">agnes-image-2.1-flash</div><div class="pill">agnes-video-v2.0</div><div class="pill">API compatible con OpenAI</div>
-<p style="margin-top:18px"><a href="https://agnes-ai.com/campaign" rel="noopener" target="_blank">Probar / conocer Agnes AI ê¢â â agnes-ai.com/campaign</a></p>
-<p style="margin-top:10px">AgnesFree êÂ· anêÂ¡lisis independiente ê¢â¬â sin afiliaciêÂ³n con Sapiens AI êÂ· precios y lêÂ­mites de jul/2026, sujetos a cambios êÂ·
-      <a href="https://github.com/linnoff88-dev/arckhe-agnesfree">linnoff88-dev/agnesfree</a> êÂ·
-      <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
+<p style="margin-top:18px"><a href="https://agnes-ai.com/campaign" rel="noopener" target="_blank">Probar / conocer Agnes AI → agnes-ai.com/campaign</a></p>
+<p style="margin-top:10px">AgnesFree · análisis independiente — sin afiliación con Sapiens AI · precios y límites de jul/2026, sujetos a cambios ·
+      <a href="https://github.com/inematds/agnesfree">linnoff88-dev/agnesfree</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-agnesfree">ARCKHÉ AI.CLUB</a></p>
 </div>
 </footer>
 <script>
   (function(){
     var KEY='agnesfree-theme';
     var b=document.body, t=document.getElementById('themeToggle');
-    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='ê¢Ëâ¬ê¯Â¸Â'; }
+    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; }
     t.addEventListener('click',function(){
       var light=b.classList.toggle('light');
-      t.textContent=light?'ê¢Ëâ¬ê¯Â¸Â':'ê°Å¸Åâ¢';
+      t.textContent=light?'☀️':'🌙';
       localStorage.setItem(KEY, light?'light':'dark');
     });
   })();
