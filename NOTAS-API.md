@@ -3,7 +3,7 @@
 Registro do que a documentação **promete** vs. o que foi **observado** em teste real.
 
 - Sessão 1: 2026-07-17 · ~70 chamadas reais à API
-- Fontes: [guia ARCKHÉ AI](https://inematds.github.io/agnesfree/guia/) · **doc oficial** https://wiki.agnes-ai.com/en/docs/agnes-image-21-flash
+- Fontes: [guia ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-agnesfree/guia/) · **doc oficial** https://wiki.agnes-ai.com/en/docs/agnes-image-21-flash
 - Chave: `AGNES_API_KEY` em `.env` (gitignored). Base: `https://apihub.agnes-ai.com/v1`
 
 **Convenção:** 📘 documentado, não verificado · ✅ observado e confirmado · ⚠️ observado e **contradiz** o documentado · ❌ **hipótese minha que caiu** · ❓ não testado
